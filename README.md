@@ -32,9 +32,9 @@
 
 ---
 
-### 📌 Featured QA Portfolio Projects
+### 📌 Featured Portfolio Projects
 
-1. **[🎭 playwright-ecommerce-e2e](https://github.com/keskinoglu312/playwright-ecommerce-e2e)**  
+1. **[🎭 -playwright-ecommerce-e2e-](https://github.com/keskinoglu312/-playwright-ecommerce-e2e-)**  
    *Playwright + TypeScript* E2E framework using Page Object Model, custom fixtures, cross-browser runs, HTML reports, and GitHub Actions CI.
 
 2. **[☕ selenium-cucumber-bdd-java](https://github.com/keskinoglu312/selenium-cucumber-bdd-java)**  
@@ -43,5 +43,8 @@
 3. **[🔌 api-test-automation](https://github.com/keskinoglu312/api-test-automation)**  
    *Playwright API + TypeScript + Ajv JSON Schema + Postman/Newman* suite covering chained CRUD, contract validation, and negative security checks.
 
-4. **[📊 qa-manual-testing-portfolio](https://github.com/keskinoglu312/qa-manual-testing-portfolio)**  
-   Complete STLC documentation suite: Master Test Plan, Test Cases (Markdown & CSV), Jira-style Bug Reports, and Requirement Traceability Matrix.
+4. **[🎨 -modular-web-starter](https://github.com/keskinoglu312/-modular-web-starter)**  
+   CSS-first modular storefront & website starter kit with Demo, Stripe & iyzico payment adapters — restyle the whole site from a single `theme.css` file.
+
+5. **[⚡ saas-landing-theme](https://github.com/keskinoglu312/saas-landing-theme)**  
+   Responsive dark-mode SaaS landing page theme built with pure HTML5, CSS3, and Vanilla JavaScript.
